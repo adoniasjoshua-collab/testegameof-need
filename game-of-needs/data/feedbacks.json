@@ -1,0 +1,910 @@
+{
+  "areas": {
+    "vida-espiritual": {
+      "nome": "Vida Espiritual & Proposito Pessoal",
+      "needs": {
+        "certainty": {
+          "pain": "Voce ate ama a Deus, mas nao sustenta rotina basica de oracao e palavra. Cada semana vira improviso e a fe oscila com o humor.",
+          "risk": "Se continuar assim, o coracao perde direcao, a familia deixa de olhar para voce como referencia e qualquer crise vira terremoto espiritual.",
+          "escapes": [
+            "Maratonar cultos on-line sem praticar nada no dia a dia",
+            "Usar trabalho e tarefas da igreja para evitar silencio com Deus",
+            "Buscar profecias de terceiros em vez de assumir devocional pessoal"
+          ]
+        },
+        "variety": {
+          "pain": "Os encontros com Deus ficaram previsiveis: mesma musica, mesma oracao, mesma leitura corrida.",
+          "risk": "Com o tempo, voce comeéa a achar a vida espiritual chata e procura emocao em lugares que esvaziam a alma.",
+          "escapes": [
+            "Pular de igreja em igreja atras de novidade",
+            "Consumir védeos motivacionais no lugar da presenéa real",
+            "Brincar com doutrinas estranhas sé para sentir emocao"
+          ]
+        },
+        "significance": {
+          "pain": "Voce serve, mas sente que ninguem vé. Parece que sua fe nao muda nada na comunidade.",
+          "risk": "Essa sensacao rouba identidade, nasce inveja dos outros ministérios e voce considera abandonar o chamado.",
+          "escapes": [
+            "Montar um personagem espiritual nas redes",
+            "Disputar microfone e cargos",
+            "Ficar em casa reclamando que ninguem reconhece"
+          ]
+        },
+        "connection": {
+          "pain": "Os relacionamentos na igreja estao superficiais. Voce lidera, mas nao abre o coracao para ninguem.",
+          "risk": "Sem cobertura, qualquer tentacao derruba e a familia percebe o distanciamento.",
+          "escapes": [
+            "Participar sé de transmissées e evitar celula presencial",
+            "Fingir que esta tudo bem para nao pedir ajuda",
+            "Criar panelinhas familiares dentro da igreja"
+          ]
+        },
+        "growth": {
+          "pain": "Estudo biblico virou repetiééo de verséculos soltos. Nao hé mentor acompanhando a sua jornada.",
+          "risk": "Voce comeéa a ensinar frases prontas, perde profundidade e fica vulnerével a qualquer doutrina.",
+          "escapes": [
+            "Comprar cursos e nunca terminar",
+            "Usar frases de efeito no lugar de reflexéo",
+            "Criticar quem estuda mais para nao admitir a estagnacao"
+          ]
+        },
+        "contribution": {
+          "pain": "Voce diz sim pra tudo, se esgota e nao lidera ninguem para assumir com voce.",
+          "risk": "Vem burnout ministerial, ressentimento com a igreja e a casa paga a conta.",
+          "escapes": [
+            "Fazer tudo sozinho para manter controle",
+            "Aceitar convites por culpa e nao por direcao",
+            "Ficar sé em oracao e nunca ir ao campo"
+          ]
+        }
+      }
+    },
+    "casamento": {
+      "nome": "Casamento / Relacionamento Amoroso",
+      "needs": {
+        "certainty": {
+          "pain": "Promessas nao séo cumpridas, contas atrasam e toda conversa séria termina em silencio ou briga.",
+          "risk": "Sem previsibilidade o casal cria guerras frias, dorme mal e abre espaco para traiéées emocionais.",
+          "escapes": [
+            "Esconder gastos e comprar por vinganéa",
+            "Desligar-se no celular para nao discutir",
+            "Fingir que esta tudo bem sé para evitar DR"
+          ]
+        },
+        "variety": {
+          "pain": "A rotina virou planilha de boletos, sem humor, sem toque e sem passeio.",
+          "risk": "O desejo esfria, outros ambientes parecem mais interessantes e o casamento fica vulnerével.",
+          "escapes": [
+            "Buscar atencao em redes sociais ou conversas escondidas",
+            "Enterrar os préprios sonhos para nao gerar conflito",
+            "Viver repetindo os mesmos programas sem presenéa"
+          ]
+        },
+        "significance": {
+          "pain": "Nenhuma conquista é celebrada juntos. Voce se sente invisivel dentro da prépria casa.",
+          "risk": "Surge a ideia de que seria melhor sozinho, o que alimenta ligacoes externas e comparacoes.",
+          "escapes": [
+            "Postar vida perfeita pra colher elogios externos",
+            "Usar os filhos como escudo para nao se mostrar",
+            "Atacar o conjuge para provar valor"
+          ]
+        },
+        "connection": {
+          "pain": "As conversas viraram recados. O toque é raro e sempre condicionado.",
+          "risk": "Amizades recebem o carinho que deveria ficar em casa e o casal vive como colegas.",
+          "escapes": [
+            "Dormir em horarios opostos",
+            "Levar todas as discussoes para a familia ou redes",
+            "Usar ironia e piadas como defesa"
+          ]
+        },
+        "growth": {
+          "pain": "Cada um estuda e cresce sozinho. Nao existem planos para o futuro em comum.",
+          "risk": "Voces viram sécios de aluguel e nao parceiros de vida.",
+          "escapes": [
+            "Criticar o ritmo do outro sem oferecer ajuda",
+            "Investir sé na carreira individual",
+            "Achar que casamento bom se sustenta sozinho"
+          ]
+        },
+        "contribution": {
+          "pain": "Voces nao servem juntos. Cada um socorre a familia ou a igreja do seu jeito.",
+          "risk": "Os filhos recebem mensagens confusas e o legado conjugal fica fraco.",
+          "escapes": [
+            "Usar voluntariado para fugir de conversar",
+            "Competir para ver quem ajuda mais",
+            "Achar que amar em silencio ja basta"
+          ]
+        }
+      }
+    },
+    "vida-espiritual-do-casal": {
+      "nome": "Vida Espiritual do Casal",
+      "needs": {
+        "certainty": {
+          "pain": "Devocional juntos é raro. Cada um ora sozinho quando sobra tempo.",
+          "risk": "Decisoes ficam sem cobertura e qualquer luta vira motivo para apontar o dedo.",
+          "escapes": [
+            "Assistir culto no mesmo sofe, mas cada um no celular",
+            "Falar de Deus sé quando tem briga",
+            "Achar que o casamento por si sé ja garante proteééo"
+          ]
+        },
+        "variety": {
+          "pain": "Os momentos espirituais séo previsiveis e sem paixéo.",
+          "risk": "Voces associam espiritualidade a tédio e deixam de buscar experiencias profundas juntos.",
+          "escapes": [
+            "Consumir conteudos diferentes e nunca conversar",
+            "Buscar novidades esotericas sé para sentir algo",
+            "Seguir o mesmo script para nao parecer fanatico"
+          ]
+        },
+        "significance": {
+          "pain": "Nao percebem impacto como dupla. Parece que Deus usa cada um separado.",
+          "risk": "Missoes diferentes afastam o casal e o lar perde identidade espiritual.",
+          "escapes": [
+            "Competir para ver quem ora mais",
+            "Postar espiritualidade nas redes e esquecer da intimidade real",
+            "Ficar calado sobre sonhos ministeriais para evitar discussao"
+          ]
+        },
+        "connection": {
+          "pain": "As oraéées séo mecénicas, sem confissao nem abraco.",
+          "risk": "Segredos emocionais crescem e criam ressentimento.",
+          "escapes": [
+            "Usar verséculo como arma na discussao",
+            "Transferir cuidado para o pastor",
+            "Rezar frases decoradas sé para cumprir tabela"
+          ]
+        },
+        "growth": {
+          "pain": "Nao existe plano espiritual conjunto, nem mentores que acompanhem.",
+          "risk": "A fe do casal fica infantil, vulnerével a fofocas e interferencias externas.",
+          "escapes": [
+            "Participar de retiros separados",
+            "Focar sé em demandas dos filhos",
+            "Achar que um culto a mais resolve"
+          ]
+        },
+        "contribution": {
+          "pain": "Voces servem em ministérios diferentes e raramente alinham agenda.",
+          "risk": "A igreja nao reconhece voces como referencia e o cansaco chega répido.",
+          "escapes": [
+            "Aceitar convites sem consultar o outro",
+            "Criticar o serviéo do conjuge em péblico",
+            "Ficar apenas intercedendo e nunca ir ao campo"
+          ]
+        }
+      }
+    },
+    "sexualidade": {
+      "nome": "Conexao, Intimidade & Sexualidade (Casais)",
+      "needs": {
+        "certainty": {
+          "pain": "Nao dé para saber quando o outro esta a fim. Qualquer tentativa vira teste.",
+          "risk": "A cama deixa de ser lugar de descanso e vira tribunal de desempenho.",
+          "escapes": [
+            "Inventar desculpas para fugir",
+            "Recorrer a pornografia escondido",
+            "Cumprir o momento sexual como obrigacao"
+          ]
+        },
+        "variety": {
+          "pain": "O roteiro é sempre o mesmo, sem conversa, sem carinho prolongado.",
+          "risk": "Desejo despenca e a mente comeéa a buscar estamulos externos.",
+          "escapes": [
+            "Consumir conteudo erotico para sentir novidade",
+            "Focar em fantasias individuais sem dividir",
+            "Recusar experimentar algo simples por vergonha"
+          ]
+        },
+        "significance": {
+          "pain": "Voce nao se sente escolhido ou admirado pelo conjuge.",
+          "risk": "A autoestima despenca e cada encontro vira prova de valor pessoal.",
+          "escapes": [
+            "Comparar com experiencias antigas",
+            "Usar o corpo como moeda de troca",
+            "Desligar-se emocionalmente para nao se frustrar"
+          ]
+        },
+        "connection": {
+          "pain": "O toque fora do quarto sumiu e falar sobre prazer parece tabu.",
+          "risk": "Cada um busca carinho em filhos, amigos ou telas, e o casal se fragiliza.",
+          "escapes": [
+            "Lotar a agenda para evitar intimidade",
+            "Fazer piadas agressivas sobre sexo",
+            "Usar o celular ate pegar no sono"
+          ]
+        },
+        "growth": {
+          "pain": "Voces nao estudam sobre sexualidade saudével. Tabus antigos continuam mandando.",
+          "risk": "Os erros se repetem e traumas séo reabertos.",
+          "escapes": [
+            "Culpar a criacao da igreja",
+            "Recusar terapia sexual",
+            "Achar que idade justifica a falta de cuidado"
+          ]
+        },
+        "contribution": {
+          "pain": "Satisfazer o outro nao é prioridade real. Depois do ato, cada um vai para um canto.",
+          "risk": "O sexo perde poder de reconciliacao e aumenta o distanciamento emocional.",
+          "escapes": [
+            "Contar apenas o préprio orgasmo",
+            "Chantagear emocionalmente com intimidade",
+            "Desconsiderar o aspecto espiritual do ato conjugal"
+          ]
+        }
+      }
+    },
+    "familia": {
+      "nome": "Familia & Convivencia Domestica",
+      "needs": {
+        "certainty": {
+          "pain": "Regras mudam conforme o humor de quem manda. As criancas nao sabem o que vale.",
+          "risk": "A casa vive em tenséo, filhos crescem inseguros e adultos se afastam do lar.",
+          "escapes": [
+            "Gritar para impor respeito",
+            "Delegar disciplina para escola ou igreja",
+            "Fingir que nao viu para evitar conflito"
+          ]
+        },
+        "variety": {
+          "pain": "Tudo vira tarefa e cobranca. Nao existe leveza na casa.",
+          "risk": "Cada um procura alegria fora e o lar perde brilho.",
+          "escapes": [
+            "Entupir agenda com compromissos",
+            "Usar telas como babé",
+            "Recusar novas tradiéées por preguiéa"
+          ]
+        },
+        "significance": {
+          "pain": "Quem cuida sente que ninguem valoriza. Fica peso e mégoa.",
+          "risk": "Cooperacao desaparece e qualquer favor vira briga.",
+          "escapes": [
+            "Cobrar gratidao o tempo todo",
+            "Postar sacrifecios nas redes",
+            "Viver como mértir para ser notado"
+          ]
+        },
+        "connection": {
+          "pain": "Cada um trancado no quarto, conversando sé por mensagem.",
+          "risk": "A familia vira pensionato e nao refegio.",
+          "escapes": [
+            "Usar sarcasmo para encerrar assuntos",
+            "Chamar todo mundo de dramatica",
+            "Evitar refeiéées em conjunto"
+          ]
+        },
+        "growth": {
+          "pain": "Nao existem rituais de leitura, estudo ou mentoria entre geracoes.",
+          "risk": "Os filhos aprendem valores apenas fora de casa.",
+          "escapes": [
+            "Terceirizar tudo para telas",
+            "Culpar a adolescencia por qualquer atitude",
+            "Dizer que falta tempo para aprender"
+          ]
+        },
+        "contribution": {
+          "pain": "A familia sé ajuda quando alguem implora. Nao existe cultura de serviéo.",
+          "risk": "Egoismo vira padrao e ninguem desenvolve empatia.",
+          "escapes": [
+            "Doar itens velhos para aliviar culpa",
+            "Comparar a prépria casa com outras",
+            "Prometer projetos sociais que nunca saem do papel"
+          ]
+        }
+      }
+    },
+    "financas": {
+      "nome": "Finanéas & Seguranca Material",
+      "needs": {
+        "certainty": {
+          "pain": "Entradas e saédas mudam todo més. Voce depende de bicos e favores.",
+          "risk": "Nome sujo, juros altos e a casa vira refem do medo.",
+          "escapes": [
+            "Fazer novo emprestimo pra pagar o antigo",
+            "Dizer que Deus vai prover e nao montar planilha",
+            "Evitar olhar o extrato"
+          ]
+        },
+        "variety": {
+          "pain": "Falta criatividade para gerar novas fontes saudéveis.",
+          "risk": "Voce cai em golpes e promessas milagrosas.",
+          "escapes": [
+            "Entrar em pirémide financeira",
+            "Comprar curso mégico sem praticar",
+            "Abandonar ideias que ja funcionaram"
+          ]
+        },
+        "significance": {
+          "pain": "Voce trabalha muito e ainda acha que nao entrega nada de valor.",
+          "risk": "Aceita qualquer proposta mal paga e alimenta a séndrome do impostor.",
+          "escapes": [
+            "Comprar para provar status",
+            "Comparar salario com colegas",
+            "Negar pedidos de negociacao com medo"
+          ]
+        },
+        "connection": {
+          "pain": "Dinheiro virou assunto proibido. Cada conversa termina em briga.",
+          "risk": "Parceiros perdem confianca e escondem gastos.",
+          "escapes": [
+            "Fazer compras secretas",
+            "Usar silencio como puniééo",
+            "Transferir toda responsabilidade para o outro"
+          ]
+        },
+        "growth": {
+          "pain": "Voce nao estuda investimentos, organizacao fiscal ou gestao.",
+          "risk": "O dinheiro evapora com inflacao e oportunidades passam.",
+          "escapes": [
+            "Seguir dicas aleatorias do TikTok",
+            "Dizer que nao leva jeito com némeros",
+            "Deixar impostos para a ultima hora"
+          ]
+        },
+        "contribution": {
+          "pain": "Generosidade depende do humor ou da sobra.",
+          "risk": "Voce se fecha, deixa de semear relacionamentos e perde favor.",
+          "escapes": [
+            "Doar sé quando tem campanha",
+            "Prometer ajudar parentes e sumir",
+            "Esperar ficar rico para contribuir"
+          ]
+        }
+      }
+    },
+    "trabalho": {
+      "nome": "Trabalho, Carreira & Negécios",
+      "needs": {
+        "certainty": {
+          "pain": "Metas mudam toda hora e voce vive apagando incendio.",
+          "risk": "Equipe perde confianca e sua imagem fica instavel.",
+          "escapes": [
+            "Aceitar tudo para parecer util",
+            "Esconder-se atras de e-mails",
+            "Culpar o mercado por qualquer atraso"
+          ]
+        },
+        "variety": {
+          "pain": "A rotina é um looping de reuniées e planilhas.",
+          "risk": "Criatividade morre e voce perde competitividade.",
+          "escapes": [
+            "Mudar de emprego sem estrategia",
+            "Lanc ar vérios projetos e largar todos",
+            "Ficar enrolando em tarefas irrelevantes"
+          ]
+        },
+        "significance": {
+          "pain": "Suas entregas passam despercebidas.",
+          "risk": "Voce aceita a mediocridade e perde promoéées.",
+          "escapes": [
+            "Falar mal da empresa",
+            "Criar personagem arrogante",
+            "Buscar validacao sé nas redes"
+          ]
+        },
+        "connection": {
+          "pain": "Networking virou troca de cartoes sem alma.",
+          "risk": "Voce fica sem aliados para sustentar projetos.",
+          "escapes": [
+            "Trabalhar isolado no home office",
+            "Participar sé de grupos que pensam igual",
+            "Usar fofoca para se enturmar"
+          ]
+        },
+        "growth": {
+          "pain": "Nao existe plano de carreira ou mentor cobrando voce.",
+          "risk": "Competencias ficam velhas e conflitos aumentam.",
+          "escapes": [
+            "Comprar cursos e nao aplicar",
+            "Esperar reconhecimento antes de estudar",
+            "Culpar RH por tudo"
+          ]
+        },
+        "contribution": {
+          "pain": "Voce entrega o minimo e nao desenvolve ninguem.",
+          "risk": "O time fica dependente e sua marca pessoal se apaga.",
+          "escapes": [
+            "Delegar sé tarefa ruim",
+            "Fazer tudo sozinho para ser indispensavel",
+            "Confundir doacao com hora extra sem propésito"
+          ]
+        }
+      }
+    },
+    "saude-emocional": {
+      "nome": "Saude Emocional & Mentalidade",
+      "needs": {
+        "certainty": {
+          "pain": "Seu humor é uma montanha-russa. Basta uma mensagem para o dia desabar.",
+          "risk": "Ansiedade e apatia roubam relacionamentos e produtividade.",
+          "escapes": [
+            "Automedicar-se sem acompanhamento",
+            "Encher a agenda para nao sentir",
+            "Assumir que 'sou assim mesmo' e pronto"
+          ]
+        },
+        "variety": {
+          "pain": "Voce busca dopamina em comida, compras ou telas.",
+          "risk": "O corpo paga a conta e a mente fica dependente.",
+          "escapes": [
+            "Virar noites rolando o feed",
+            "Assumir desafios demais e abandonar todos",
+            "Evitar o basico como caminhar ao ar livre"
+          ]
+        },
+        "significance": {
+          "pain": "Sente que ninguem entende sua dor. Parece invisivel.",
+          "risk": "Isolamento e vitimismo derrubam sonhos importantes.",
+          "escapes": [
+            "Comparar traumas para vencer discussoes",
+            "Romantizar sofrimento nas redes",
+            "Desacreditar elogios sinceros"
+          ]
+        },
+        "connection": {
+          "pain": "Pedir ajuda parece fraqueza. Voce prefere sumir.",
+          "risk": "Explosoes afastam justamente quem queria estar perto.",
+          "escapes": [
+            "Sumir das mensagens",
+            "Fazer piada com a prépria dor",
+            "Criar dependencias emocionais repentinas"
+          ]
+        },
+        "growth": {
+          "pain": "Nao hé terapia consistente nem diario para processar emocoes.",
+          "risk": "Gatilhos antigos seguem mandando na sua vida.",
+          "escapes": [
+            "Comecar terapia e parar na terceira sesséo",
+            "Esperar sé por milagres instantaneos",
+            "Estudar teoria sem aplicar técnicas"
+          ]
+        },
+        "contribution": {
+          "pain": "Toda energia vai para sobreviver. Falta felego para cuidar de alguem.",
+          "risk": "Seus dons ficam guardados e nasce sensacao de inutilidade.",
+          "escapes": [
+            "Dar conselhos que nem voce segue",
+            "Virar salvador para fugir dos préprios problemas",
+            "Evitar causas sociais por medo de gatilhos"
+          ]
+        }
+      }
+    },
+    "habitos-vicios": {
+      "nome": "Habitos, Telas & Vicios Modernos",
+      "needs": {
+        "certainty": {
+          "pain": "O celular manda na sua vida. Quando percebe, ja passou a madrugada acordado.",
+          "risk": "Disciplina evapora e os relacionamentos reais desmontam.",
+          "escapes": [
+            "Trocar sono por jogos",
+            "Inventar justificativas espirituais para recaédas",
+            "Mentir dizendo que para quando quiser"
+          ]
+        },
+        "variety": {
+          "pain": "Voce precisa de estamulo o tempo todo e nao sustenta nada profundo.",
+          "risk": "Nenhum projeto avanca mais que alguns minutos.",
+          "escapes": [
+            "Consumir conteudo cada vez mais pesado",
+            "Comecar dezenas de hobbies e abandonar",
+            "Fugir de ambientes silenciosos"
+          ]
+        },
+        "significance": {
+          "pain": "A vergonha das recaédas faz voce acreditar que é caso perdido.",
+          "risk": "Identidade gruda no vécio e contamina todas as areas.",
+          "escapes": [
+            "Usar humor para disfarcar",
+            "Postar indiretas para ser notado",
+            "Culpar familia ou igreja pela falta de apoio"
+          ]
+        },
+        "connection": {
+          "pain": "Voce troca gente por tela. Prefere conversa com algoritmo.",
+          "risk": "A sensibilidade emocional morre e o toque real incomoda.",
+          "escapes": [
+            "Ficar apenas em grupos virtuais",
+            "Montar perfis secretos",
+            "Usar relacionamento para esconder o vécio"
+          ]
+        },
+        "growth": {
+          "pain": "Nao monitora progresso. Sem indicadores, repete o ciclo.",
+          "risk": "A recaéda vira padrao e a culpa aumenta.",
+          "escapes": [
+            "Apagar e instalar aplicativos toda semana",
+            "Trocar uma compulsao por outra",
+            "Consumir conteudo sobre disciplina sem aplicar"
+          ]
+        },
+        "contribution": {
+          "pain": "Suas vitérias nao viram apoio para ninguem.",
+          "risk": "Outros seguem sofrendo sem o seu testemunho.",
+          "escapes": [
+            "Falar sé no anonimato",
+            "Exagerar historias e depois sumir",
+            "Esperar ficar 100% para comeéar a ajudar"
+          ]
+        }
+      }
+    },
+    "produtividade": {
+      "nome": "Produtividade, Disciplina & Rotina",
+      "needs": {
+        "certainty": {
+          "pain": "Voce vive reagindo. Cada pedido vira urgéncia.",
+          "risk": "As metas nao se cumprem e a culpa trava novos planos.",
+          "escapes": [
+            "Criar listas enormes e nao executar",
+            "Culpar o relagio",
+            "Arrumar a mesa para evitar o essencial"
+          ]
+        },
+        "variety": {
+          "pain": "Para fugir do tédio, voce troca tudo ao mesmo tempo.",
+          "risk": "Nenhum hébito cola e voce volta ao caos.",
+          "escapes": [
+            "Comprar planner novo todo més",
+            "Abandonar método antes de completar um ciclo",
+            "Buscar motivacao sé quando tem novidade"
+          ]
+        },
+        "significance": {
+          "pain": "Voce nao enxerga sentido nas tarefas. Trabalha sé para apagar incendio.",
+          "risk": "Sondrome do impostor cresce e a qualidade cai.",
+          "escapes": [
+            "Comparar resultados com influenciadores",
+            "Pedir validacao a cada passo",
+            "Fugir para redes quando sente presséo"
+          ]
+        },
+        "connection": {
+          "pain": "Voce se isola para produzir e perde suporte.",
+          "risk": "Sem aliancas, qualquer queda derruba a agenda.",
+          "escapes": [
+            "Recusar ajuda para nao explicar",
+            "Criticar o ritmo alheio",
+            "Prometer presenéa sé depois que tudo se ajeitar"
+          ]
+        },
+        "growth": {
+          "pain": "Voce apenas executa, nunca revisa processos.",
+          "risk": "O trabalho fica datado e voce se torna facilmente substituével.",
+          "escapes": [
+            "Dizer que sempre fez assim",
+            "Colecionar cursos de produtividade",
+            "Cacar hacks milagrosos"
+          ]
+        },
+        "contribution": {
+          "pain": "Voce guarda os aprendizados para si.",
+          "risk": "A equipe depende eternamente de voce e o cansaco aumenta.",
+          "escapes": [
+            "Esconder processos para parecer indispensavel",
+            "Fazer tudo sozinho",
+            "Ajudar apenas quando elogiam"
+          ]
+        }
+      }
+    },
+    "autoestima": {
+      "nome": "Autoestima, Identidade & Significado Pessoal",
+      "needs": {
+        "certainty": {
+          "pain": "Sua autoimagem muda conforme elogios ou criticas.",
+          "risk": "Voce decide pela necessidade de agradar, nao por conviccao.",
+          "escapes": [
+            "Virar camaleao social",
+            "Prometer alem do que consegue",
+            "Evitar riscos por medo de parecer ridéculo"
+          ]
+        },
+        "variety": {
+          "pain": "Voce busca validacao em experiencias superficiais.",
+          "risk": "Nunca aprofunda em nada e vive de comparacao.",
+          "escapes": [
+            "Mudar visual toda semana",
+            "Seguir modinhas motivacionais sem filtro",
+            "Expor vulnerabilidades sé para ganhar likes"
+          ]
+        },
+        "significance": {
+          "pain": "Sente que nao importa para ninguem.",
+          "risk": "Aceita relacionamentos e trabalhos que te diminuem.",
+          "escapes": [
+            "Inflar historias para parecer grande",
+            "Desmerecer conquistas antes que alguem critique",
+            "Buscar prémios répidos em vez de legado"
+          ]
+        },
+        "connection": {
+          "pain": "Voce teme ser descoberto e evita intimidade real.",
+          "risk": "Fica cercado de conhecidos, mas sem amigos.",
+          "escapes": [
+            "Ser engracado o tempo todo",
+            "Sumir quando pedem sinceridade",
+            "Anular desejos para ser aceito"
+          ]
+        },
+        "growth": {
+          "pain": "Nunca celebra evolucao, sempre acha que falta algo.",
+          "risk": "Nao se posiciona, vive como aprendiz eterno.",
+          "escapes": [
+            "Fazer testes de personalidade sem aplicar nada",
+            "Comprar cursos e deixé-los parados",
+            "Criticar quem se destaca"
+          ]
+        },
+        "contribution": {
+          "pain": "Voce acha que nao tem nada para oferecer.",
+          "risk": "Talentos ficam guardados e ninguem lembra de voce.",
+          "escapes": [
+            "Dar conselhos passivo-agressivos",
+            "Esperar convite perfeito",
+            "Ficar sé opinando sobre tudo"
+          ]
+        }
+      }
+    },
+    "vida-social": {
+      "nome": "Vida Social & Amizades",
+      "needs": {
+        "certainty": {
+          "pain": "Amizades entram e saem répido. Voce nunca sabe quem realmente fica.",
+          "risk": "Quando a crise chega, nao hé rede de apoio.",
+          "escapes": [
+            "Entrar em qualquer roda para nao ficar sé",
+            "Sumir sem explicar",
+            "Forcar intimidade em poucos dias"
+          ]
+        },
+        "variety": {
+          "pain": "Os encontros séo sempre os mesmos assuntos mornos.",
+          "risk": "A rede social seca e voce perde novas perspectivas.",
+          "escapes": [
+            "Viver de festas superficiais",
+            "Repetir historias para ser o centro",
+            "Recusar convites novos por preguiéa"
+          ]
+        },
+        "significance": {
+          "pain": "Voce sente que ninguem nota sua presenéa.",
+          "risk": "Acaba exagerando ou se anulando completamente.",
+          "escapes": [
+            "Criar brigas para chamar atencao",
+            "Virar conselheiro dos dramas alheios",
+            "Sumir para ver quem sente falta"
+          ]
+        },
+        "connection": {
+          "pain": "Conversas séo superficiais. Falta escuta verdadeira.",
+          "risk": "Fofoca domina e confianca evapora.",
+          "escapes": [
+            "Compartilhar segredos que nao séo seus",
+            "Falar sé de trabalho ou conquistas",
+            "Mexer no celular enquanto o outro fala"
+          ]
+        },
+        "growth": {
+          "pain": "Sua roda nao puxa novas ideias.",
+          "risk": "Voce estaciona com gente que sé reclama.",
+          "escapes": [
+            "Criticar amigos que crescem",
+            "Evitar grupos de estudo",
+            "So conviver com quem pensa igual"
+          ]
+        },
+        "contribution": {
+          "pain": "Voce oferece opiniéo, mas nao ajuda de verdade.",
+          "risk": "As amizades ficam rasas e desequilibradas.",
+          "escapes": [
+            "Comprar afeto com presentes caros",
+            "Prometer presenéa e nao aparecer",
+            "Pagar contas para controlar os outros"
+          ]
+        }
+      }
+    },
+    "projetos-sonhos": {
+      "nome": "Projetos Pessoais & Sonhos",
+      "needs": {
+        "certainty": {
+          "pain": "Planos mudam toda semana. Voce nunca sabe qual sonho priorizar.",
+          "risk": "Projetos morrem antes de nascer e a fe em si mesmo diminui.",
+          "escapes": [
+            "Comecar vérios cursos ao mesmo tempo",
+            "Esperar o momento perfeito",
+            "Culpar a familia pela falta de apoio"
+          ]
+        },
+        "variety": {
+          "pain": "Voce tem ideias demais e zero filtro.",
+          "risk": "Energia vai embora e nada se conclui.",
+          "escapes": [
+            "Adicionar nova ideia sempre que surge desafio",
+            "Postar bastidores sem executar",
+            "Abandonar projeto quando perde emocao"
+          ]
+        },
+        "significance": {
+          "pain": "Ninguem incentiva e voce acha que o sonho é bobagem.",
+          "risk": "Acaba executando o sonho dos outros.",
+          "escapes": [
+            "Buscar aprovacao da familia",
+            "Fazer discursos enormes para justificar",
+            "Comparar com quem tem anos de vantagem"
+          ]
+        },
+        "connection": {
+          "pain": "Voce trabalha sozinho, sem mentoria ou parceria.",
+          "risk": "As ideias ficam sé na cabeca.",
+          "escapes": [
+            "Esconder protétipos por medo",
+            "Frequentar eventos sé para se sentir ocupado",
+            "Esperar ficar perfeito para mostrar"
+          ]
+        },
+        "growth": {
+          "pain": "Voce nao estuda mercado, tendéncia ou técnica.",
+          "risk": "O sonho fica ultrapassado antes de sair do papel.",
+          "escapes": [
+            "Consumir inspiracao sem dados",
+            "Perguntar sé para amigos préximos",
+            "Ignorar feedback profissional"
+          ]
+        },
+        "contribution": {
+          "pain": "Seus projetos nao incluem impacto real.",
+          "risk": "Fica dificil atrair parceiros e patrocinadores.",
+          "escapes": [
+            "Prometer ajudar depois que der certo",
+            "Fazer campanhas sociais sé de marketing",
+            "Adiar doacoes com desculpa de falta de estrutura"
+          ]
+        }
+      }
+    },
+    "contribuicao": {
+      "nome": "Contribuicao, Impacto & Servico ao Proximo",
+      "needs": {
+        "certainty": {
+          "pain": "Voce ajuda quando sobra tempo ou quando alguem pede chorando.",
+          "risk": "Ninguem conta com voce e os projetos nao amadurecem.",
+          "escapes": [
+            "Assumir causas sem planejar",
+            "Doar impulsivamente e se arrepender",
+            "Esperar instituicoes resolverem tudo"
+          ]
+        },
+        "variety": {
+          "pain": "Voce serve sempre do mesmo jeito. Perde contato com dores reais.",
+          "risk": "Cansaco bate e o impacto some.",
+          "escapes": [
+            "Inventar causa nova toda semana",
+            "Organizar eventos apenas para foto",
+            "Recusar inovacao porque dé trabalho"
+          ]
+        },
+        "significance": {
+          "pain": "Voce acha que ninguem reconhece sua entrega.",
+          "risk": "Serve por obrigacao e nao por amor.",
+          "escapes": [
+            "Cobrar aplauso",
+            "Medir valor por curtidas",
+            "Comparar com projetos gigantes"
+          ]
+        },
+        "connection": {
+          "pain": "A equipe voluntéria é fria e distante.",
+          "risk": "Solidariedade vira burocracia sem afeto.",
+          "escapes": [
+            "Fechar-se em planilhas",
+            "Criticar voluntérios em péblico",
+            "Tratar beneficiados como némeros"
+          ]
+        },
+        "growth": {
+          "pain": "Voce nao aprende novas metodologias sociais.",
+          "risk": "Projetos ficam amadores e perdem apoio.",
+          "escapes": [
+            "Repetir o mesmo evento anual",
+            "Ignorar especialistas",
+            "Achar que boa intencao basta"
+          ]
+        },
+        "contribution": {
+          "pain": "Desejo de servir é grande, mas falta estrategia.",
+          "risk": "Vira assistencialismo pontual e nao transforma ninguem.",
+          "escapes": [
+            "Resolver tudo sozinho",
+            "Criar dependencia emocional dos atendidos",
+            "Prometer presenéa e nao cumprir"
+          ]
+        }
+      }
+    }
+  },
+  "actions": {
+    "certainty": {
+      "tony": "Tony Robbins: mude o estado agora. Respire fundo, bata no peito e escolha uma decisao simples que devolva estabilidade para {{area}} hoje.",
+      "paulo": "Paulo Vieira: escreva trés indicadores de {{need}} em {{area}} (ex.: contas pagas, rotina cumprida, pessoas alinhadas) e acompanhe toda semana.",
+      "wendel": "Wendel Carvalho: pare de enrolar. Procure quem bagunca {{area}}, fale direto e combine limites claros.",
+      "claudio": "Pr. Claudio Duarte: irmao, ate Nos precisou de projeto. Senta, ora e mostra para a familia como seré o passo a passo de {{area}}.",
+      "transformacao": "Transformacao Pratica: reserve 15 minutos diarios para revisar agenda, ajustar rota e agradecer o que ja esta seguro em {{area}}.",
+      "fraseFinal": "Seguranca bem cuidada abre espaco para obedecer com paz em {{area}}.",
+      "challenges": [
+        "Organize um quadro com prioridades da semana para {{area}} e deixe visével em casa.",
+        "Envie um audio explicando a alguem de confianca como protegeré {{area}} nos préximos sete dias.",
+        "Simule um imprevisto e escreva qual plano B aplicaré em {{area}} se acontecer amanha."
+      ]
+    },
+    "variety": {
+      "tony": "Tony Robbins: coloque musica, mova o corpo e escolha uma novidade pequena para {{area}} ainda esta semana.",
+      "paulo": "Paulo Vieira: planeje trés experiencias renovadoras que facam sentido para {{area}} e avalie qual reacendeu sua energia.",
+      "wendel": "Wendel Carvalho: encara um desafio que te deixe vivo é um curso, passeio ou conversa diferente ligado a {{area}}.",
+      "claudio": "Pr. Claudio Duarte: Deus gosta de novidade também. Ria com quem caminha com voce e teste algo simples em {{area}}.",
+      "transformacao": "Transformacao Pratica: aplique o método 3x3 é crie trés ideias, teste por trés dias e mantenha o que trouxe vida para {{area}}.",
+      "fraseFinal": "Quando hé estamulo consciente, {{area}} volta a ter brilho.",
+      "challenges": [
+        "Troque o local habitual de {{area}} por um ambiente novo (praéa, cafe, sala arrumada).",
+        "Convide alguem diferente para participar de uma atividade de {{area}} e peéa feedback sincero.",
+        "Inclua um elemento surpresa semanal como playlist, jogo ou leitura ligada a {{area}}."
+      ]
+    },
+    "significance": {
+      "tony": "Tony Robbins: lembre quem depende de voce em {{area}} e declare em voz alta que nao vai abandonar essa misséo.",
+      "paulo": "Paulo Vieira: tire da cabeca e coloque no papel cinco resultados que ja entregou em {{area}}.",
+      "wendel": "Wendel Carvalho: pare de pedir licenca. Ofereca hoje uma entrega ousada em {{area}}, nem que seja pequena.",
+      "claudio": "Pr. Claudio Duarte: irmao, ate Jonas fugiu e deu ruim. Honre alguem real de {{area}} com um gesto simples e sincero.",
+      "transformacao": "Transformacao Pratica: mande uma mensagem oferecendo ajuda concreta que prove seu valor em {{area}}.",
+      "fraseFinal": "Quando voce se reconhece importante em {{area}}, tudo muda de lugar.",
+      "challenges": [
+        "Grave um audio compartilhando um aprendizado recente de {{area}} e envie para quem precisa.",
+        "Celebre uma conquista pequena de {{area}} com quem esta perto.",
+        "Convide alguem para ser mentor ou aprendiz ao seu lado em {{area}}."
+      ]
+    },
+    "connection": {
+      "tony": "Tony Robbins: respire gratidao e converse olhando nos olhos de quem divide {{area}} com voce.",
+      "paulo": "Paulo Vieira: faéa um contrato emocional simples é o que cada pessoa precisa e o que pode entregar em {{area}}.",
+      "wendel": "Wendel Carvalho: derrube a armadura. Conte seus medos reais ligados a {{area}} e peéa o mesmo do outro.",
+      "claudio": "Pr. Claudio Duarte: menos serméo e mais abraco. Peca perdéo onde pesou a méo em {{area}}.",
+      "transformacao": "Transformacao Pratica: crie um ritual semanal sem telas dedicado a escuta e toque para fortalecer {{area}}.",
+      "fraseFinal": "Pertencimento sincero transforma {{area}} em refegio.",
+      "challenges": [
+        "Marque um cafe ou caminhada sé para ouvir como a outra pessoa se sente em {{area}}.",
+        "Envie uma carta agradecendo algo especifico da relacao dentro de {{area}}.",
+        "Faca um dia sem celular dedicado a fortalecer {{area}}."
+      ]
+    },
+    "growth": {
+      "tony": "Tony Robbins: entre em modo imersao. Escolha uma habilidade chave de {{area}} e mergulhe 30 dias nela.",
+      "paulo": "Paulo Vieira: monte um plano com leitura, prética e mentoria para evoluir em {{area}}.",
+      "wendel": "Wendel Carvalho: procure um mentor que te dé feedback duro sobre {{area}} e obedeéa.",
+      "claudio": "Pr. Claudio Duarte: quem nao cresce vira piada no reino. Compartilhe o que esta aprendendo e aceite correcao.",
+      "transformacao": "Transformacao Pratica: siga o ciclo aprenderépraticaréensinar aplicando algo novo em {{area}} toda semana.",
+      "fraseFinal": "Crescimento constante mantém {{area}} viva.",
+      "challenges": [
+        "Escolha um livro, curso ou podcast sobre {{area}} e feche um capitulo por semana.",
+        "Use a nova habilidade em um microprojeto real ligado a {{area}}.",
+        "Ensine o que aprendeu sobre {{area}} para alguem em ate sete dias."
+      ]
+    },
+    "contribution": {
+      "tony": "Tony Robbins: pergunte quem precisa de voce em {{area}} e aja agora.",
+      "paulo": "Paulo Vieira: defina metas claras é quantas pessoas, horas ou reais voce investira em {{area}}.",
+      "wendel": "Wendel Carvalho: assuma publicamente qual causa em {{area}} voce abraca para ter coragem de continuar.",
+      "claudio": "Pr. Claudio Duarte: sente com quem recebe sua entrega em {{area}} e ouéa suas dores. é assim que Jesus fazia.",
+      "transformacao": "Transformacao Pratica: liste as préximas trés entregas concretas de {{area}}, bloqueie agenda e cumpra.",
+      "fraseFinal": "Impacto generoso transforma {{area}} em legado.",
+      "challenges": [
+        "Escolha uma pessoa ou familia para abenaoar com uma acao ligada a {{area}} esta semana.",
+        "Separe um valor fixo ou horas mensais para investir em {{area}}.",
+        "Monte uma pequena equipe para executar uma ideia répida conectada a {{area}}."
+      ]
+    }
+  }
+}
